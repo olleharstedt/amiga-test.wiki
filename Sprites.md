@@ -16,6 +16,8 @@ TODO: Amiga Sprite Re-usage using Copper. => Spriteplayfield
 
 TODO: Possible compatibility issues between AmigaOS 1.3 - 3.9, AmigaOS 4.
 
+TODO: Discussion about how many sprites are possible to show at once under different circumstances, like vertical/horizontal overlapping, same or different sprite image, etc.
+
 ## Resources
 
 Sprite tricks, collection of articles: https://codetapper.com/amiga/sprite-tricks/
