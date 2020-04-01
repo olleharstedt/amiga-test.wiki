@@ -15,3 +15,9 @@ TODO: Amiga Sprite Channel vertical re-usage
 TODO: Amiga Sprite Re-usage using Copper. => Spriteplayfield
 
 TODO: Possible compatibility issues between AmigaOS 1.3 - 3.9, AmigaOS 4.
+
+## Resources
+
+Sprite tricks, collection of articles: https://codetapper.com/amiga/sprite-tricks/
+
+TODO: Amiga hardware manual, sprites
