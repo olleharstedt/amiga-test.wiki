@@ -2,6 +2,8 @@
 
 On the 16-bit variants of the chipset all sprites are 16 pixels wide at all times.  They can be as tall as 511 non-interlaced pixels.  They are low resolution in all low and high resolution screens and high resolution in the super high resolution screenmode on ECS.
 
+TODO: Example in C and ASM to show a single sprite. (Possibly also in Blitz and AMOS.)
+
 ## AGA
 
 AGA sprites are always set at the same horizontal resolution of the fetch rate of the chipset.  When using the fast-page 32-bit fetch rate, the sprites are all 64 pixels across.  When the fetch rate is 32-bit the sprites are all 32 pixels across.  The 16-bit fetch rate should not be used unless backward compatibility to OCS/ECS is needed.
