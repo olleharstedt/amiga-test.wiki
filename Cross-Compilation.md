@@ -8,7 +8,7 @@ Must also download NDK and copy includes and libs to relevant folder.
 
 Set path in bash:
 
-    $ export VBCC=~/kod/vbcc
+    $ export VBCC=<your vbcc folder>
 
 Simple hello world without depencies:
 
