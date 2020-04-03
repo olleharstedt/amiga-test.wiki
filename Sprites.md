@@ -16,7 +16,9 @@ TODO: How to show a sprite in asm
 
 TODO: How to show a sprite in C
 
-TODO: Amiga Sprite Channel vertical re-usage
+## Amiga Sprite Channel vertical re-use
+
+To multiplex sprite images vertically, one merely puts another sprite header after the previous sprite's image data.  The channel is terminated by a dummy header consisting of 2 bitplanes worth of zeroes.
   
 TODO: Amiga Sprite Re-usage using Copper. => Spriteplayfield
 
@@ -27,7 +29,7 @@ TODO: Collision detection
 AmigaOS 4.x enforces system-friendliness with an MMU forbidding access to the chipset registers using any other means.  AmigaOne computers lack an Amiga-compatible chipsets and therefore are bound to their graphics card drivers.  I do not recommend using Amiga chipsets nor sprites in AmigaOS 4 nor MorphOS under PowerPC.
 
 ## Common use-cases of sprites in classic Amiga games
-###(using for background, hero sprite, bullets, etc etc)
+### (using for background, hero sprite, bullets, etc etc)
 
 Due to the palette limitations of sprites, they are seldom used for large characters so BOBs are generally preferred for large objects with full palette requirements.
 
