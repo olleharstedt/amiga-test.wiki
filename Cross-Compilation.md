@@ -17,3 +17,7 @@ Simple hello world without depencies:
 To link with Amiga libs:
 
     $ vc +aos68k -o screen -lauto -lamiga screen.c
+
+## Resources
+
+Some nice slides from Amiga Ireland 2020: http://www.jeacle.ie/pub/articles/vbcc/kj-vbcc.pdf
