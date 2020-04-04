@@ -1,3 +1,7 @@
+## GCC 6.5 Cross Compiler
+
+Follow the instructions in the ReadMe.md file at https://github.com/bebbo/amiga-gcc
+
 ## VBCC and VASM
 
 The following guide worked without any problems on my Ubuntu (RockPro64) system:
